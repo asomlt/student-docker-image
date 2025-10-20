@@ -13,6 +13,7 @@ public class helloController {
 	@RequestMapping("/")
 	public List<StudentEntity> hello() {
 		return repo.findAll();
+		System.out.print("");
 	}
 
 }
